@@ -104,9 +104,4 @@ Student-Performance-Analysis/
 - Add more informative dashboard features.
 - Improve prediction explanations.
 
-## Author
 
-UIT University
-Knowledge Engineering Student
-
-Individual Portfolio Project
